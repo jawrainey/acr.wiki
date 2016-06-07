@@ -5,12 +5,14 @@
 [ACR](https://github.com/jawrainey/acr/) is an audio based communication system that aims to initiate engagements between older citizens and researchers. It responds to [Newcastle University’s](www.ncl.ac.uk/) and [Open Lab’s](https://openlab.ncl.ac.uk/) civic engagement agenda. Older citizens are matched to researchers based on their skills with the vision that ACR will mediate the initial steps of integrating older citizens and their volunteered skills into a research team. Two artefacts were created based on previous [design workshops](), which this Wikipedia outlines the hardware and software details of, including:
 
 1. Software architecture
-    - conversation structure
-    - Server: REST API
-    - Server: database design
-    - Server: flask application and website
-    - Server: matchmaking algorithm
-    - Client: using features on the artefacts
+    - Conversation structure
+    - Server
+        - REST API
+        - Database design
+        - Recruiting website
+        - Matchmaking algorithm
+    - Client
+        - Core features
 2. Hardware
     - Structure
     - [[ Book | book ]]
