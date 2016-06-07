@@ -13,6 +13,16 @@
     - Client: using features on the artefacts
 2. Hardware
     - Structure
-    - Book: 
-    - Vase: Motor control
-    - Vase: Moving platform
+    - Book
+        - control mechanism
+        - power
+        - controls
+        - audio and recording
+        - notification
+    - Vase
+        - control mechanism
+        - power
+        - motor control
+        - moving platform
+        - audio and recording
+        - notifications
