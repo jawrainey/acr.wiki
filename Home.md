@@ -13,7 +13,7 @@
     - Client: using features on the artefacts
 2. Hardware
     - Structure
-    - Book
+    - [[ Book | book ]]
         - control mechanism
         - power
         - controls
