@@ -12,3 +12,7 @@
     - Server: matchmaking algorithm
     - Client: using features on the artefacts
 2. Hardware
+    - Structure
+    - Book: 
+    - Vase: Motor control
+    - Vase: Moving platform
