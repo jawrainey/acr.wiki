@@ -44,7 +44,7 @@ This website uses [Flask's views](https://github.com/jawrainey/acr/blob/master/a
 - __/__
     - Advertises the project and provides two buttons that link to the participate page. A session variable is saved depending on the button pressed. This saves the `role` of the viewer as either `citizen` or `researcher`, which is used within the participate form to customise the view. If visit the participate page without having been on the home page, then a drop-menu is shown for them to select their role.
 - __/participate__
-    - Saves the users details, and runs the matchmaking algorithm against the saved user details. This is where the users unique token (that is assigned to each hardware-client and used as the unique token in a conversation) is generated.
+    - Saves the users details, and runs the matchmaking algorithm against the saved user details. This is where the users unique token (that is assigned to each hardware-client and used as the unique token in a conversation) is generated. When a user hovers of the 'example skills' images provided, then the skills is displayed to assist them in thinking of skills they may volunteer to researchers.
 
 ![Home page](https://www.dropbox.com/s/pmmo2jzrwqbqftk/home.png?dl=1 "Home page for advertising the project")
 ![Sign-up](https://www.dropbox.com/s/e4cy8lnjf8j9fc9/participate.png?dl=1 "Participant sign-up form")
