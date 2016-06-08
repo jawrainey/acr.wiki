@@ -2,7 +2,7 @@
 
 > How can technologies enable citizens to have an active role in research?
 
-[ACR](https://github.com/jawrainey/acr/) is an audio based communication system that aims to initiate engagements between older citizens and researchers. It responds to [Newcastle University’s](www.ncl.ac.uk/) and [Open Lab’s](https://openlab.ncl.ac.uk/) civic engagement agenda. Older citizens are matched to researchers based on their skills with the vision that ACR will mediate the initial steps of integrating older citizens and their volunteered skills into a research team. 
+[ACR](https://github.com/jawrainey/acr/) is an audio based communication system that aims to initiate engagements between older citizens and researchers. It responds to [Newcastle University’s](www.ncl.ac.uk/) and [Open Lab’s](https://openlab.ncl.ac.uk/) civic engagement agenda. Older citizens are matched to researchers based on their skills with the vision that ACR will mediate the initial steps of integrating older citizens and their skills into a research team. 
 
 Two bespoke artefacts were created to explore this research question and based on previous design workshops undertaken with researchers and participants, which are illustrated below. This Wikipedia outlines the software and hardware for audio conversations to be exchanged between the researcher (book) and citizen (vase):
 
