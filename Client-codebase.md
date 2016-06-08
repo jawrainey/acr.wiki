@@ -2,7 +2,7 @@ The [client codebase](https://github.com/jawrainey/acr/blob/master/client/client
 
 ## Features
 
-Core features offered by the client were created to enable asynchronous audio communication through [bespoke hardware](https://github.com/jawrainey/acr/wiki). To interact with the hardware, [callbacks](https://github.com/jawrainey/acr/blob/master/client/client.py#L308-L321) are used that invoke public methods (the features described below) when the user wishes to perform a specific action, each of which are detailed in turn:
+These were created to enable asynchronous audio communication through [bespoke hardware](https://github.com/jawrainey/acr/wiki). To interact with the hardware, [callbacks](https://github.com/jawrainey/acr/blob/master/client/client.py#L308-L321) are used that invoke public methods (the features described below) when the user wishes to perform a specific action, each of which are detailed in turn:
 
 ### [State](https://github.com/jawrainey/acr/blob/master/client/client.py#L173-L201)
 
@@ -20,7 +20,7 @@ Invokes [aplay](http://linux.die.net/man/1/aplay) on the _current message_, and 
 
 ### [Next](https://github.com/jawrainey/acr/blob/master/client/client.py#L101-L128)
 
-Plays the next unread (if any) for the matched user, removing the played audio from the unread list, otherwise plays the next read message in the known state, including looping back if the start or end of the read list has been reached. The current message is updated to the one selected and being played.
+Plays the next unread audio message for the matched user, removing the audio from the unread list. Otherwise, plays the next read message, including looping back if the start or end of the read list has been reached. The current message is updated to the one selected and being played.
 
 ### [Previous](https://github.com/jawrainey/acr/blob/master/client/client.py#L130-L142)
 
