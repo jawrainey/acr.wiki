@@ -18,12 +18,12 @@ __Software architecture__
     - [[ Matchmaking algorithm | Server-codebase#matchmaking-algorithm ]]
 - [[ Client codebase | client-codebase ]]
     - [[ Features | client-codebase#features ]]
+      - [[ State | client-codebase#features#state ]]
       - [[ Record | client-codebase#features#record ]]
       - [[ Play | client-codebase#features#play ]]
       - [[ Next | client-codebase#features#next ]]
       - [[ Previous | client-codebase#features#previous ]]
       - [[ Users | client-codebase#features#users ]]
-      - [[ State | client-codebase#features#state ]]
 
 __Hardware architecture__
 
