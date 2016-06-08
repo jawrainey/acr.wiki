@@ -49,4 +49,4 @@ This website uses [Flask's views](https://github.com/jawrainey/acr/blob/master/a
 
 ## Matchmaking algorithm
 
-[This](https://github.com/jawrainey/acr/blob/master/matchmaking.py) proof-of-concept algorithm pairs un-matched users by role (i.e. citizens to researchers and vice versa) based on overlapping skills; future improvements would utilise [NLTK](http://www.nltk.org/) and rank skills to enable sorting.
+[This](https://github.com/jawrainey/acr/blob/master/matchmaking.py) proof-of-concept algorithm pairs unmatched users by role (i.e. citizens to researchers and vice versa) based on overlapping skills; future improvements would utilise [NLTK](http://www.nltk.org/) and rank skills to enable sorting.
