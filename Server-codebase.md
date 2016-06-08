@@ -1,5 +1,3 @@
-# Server codebase
-
 The server hosts the recruiting website and REST API used by the clients. This wiki covers the implementation of each feature, detailing how it could be used by _you_ when modifying or writing your own client implementation or running the software yourself.
 
 ## REST API
