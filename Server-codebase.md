@@ -31,10 +31,6 @@ The [API](https://github.com/jawrainey/acr/blob/master/app/api.py) provides thre
     - Returns:
         - (JSON) a list (`matches`) of individuals (unique tokens) that the sender is matched with.
 
-## Database design
-
-???
-
 ## Recruiting website
 
 This website uses [Flask's views](https://github.com/jawrainey/acr/blob/master/app/views.py) & [models](https://github.com/jawrainey/acr/blob/master/app/models.py), and Jinja2's [templating](https://github.com/jawrainey/acr/tree/master/app/templates) to prevent code duplication across templates. A description of the routes within the website, including non-obvious design choices are detailed below:
