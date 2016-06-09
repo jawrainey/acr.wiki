@@ -4,4 +4,4 @@ The embedded technology in the book is controlled by [RaspBerry Pi Zero](https:/
 
 
 # Controls
-The functions on the Pi are controlled using Tactile buttons connected to [GPIO pins]((https://github.com/jawrainey/acr/blob/master/client/client.py#L173-L201))
+The functions on the Pi are controlled using Tactile buttons connected to [GPIO pins](https://github.com/jawrainey/acr/blob/master/client/client.py#L173-L201)
