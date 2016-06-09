@@ -13,7 +13,6 @@ __Software architecture__
 - [[ Conversation structure | Conversation-structure ]]
 - [[ Server codebase | Server-codebase ]]
     - [[ REST API | Server-codebase#rest-api ]]
-    - [[ Database design | Server-codebase#database-design ]]
     - [[ Recruiting website | Server-codebase#recruiting-website ]]
     - [[ Matchmaking algorithm | Server-codebase#matchmaking-algorithm ]]
 - [[ Client codebase | client-codebase ]]
